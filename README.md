@@ -45,7 +45,5 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wazmiali)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://wazmidev.vercel.app/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=wazmiali&style=flat-square&color=blue)
 ---
 ![Profile Views](https://komarev.com/ghpvc/?username=wazmiali&label=Profile%20Views&color=0e75b6&style=flat)
