@@ -1,6 +1,6 @@
 ## 💫 Hi, I'm Wazmi Ali
 
-🎓 Final-year **B.Tech student specializing in Artificial Intelligence & Machine Learning (AIML)** at GL Bajaj Institute of Technology & Management.  
+🎓 Final-year B.Tech student specializing in Artificial Intelligence & Machine Learning (AIML) at GL Bajaj Institute of Technology & Management.  
 🤖 Passionate about **AI, Machine Learning, and LLMs**, focused on turning models into real-world web applications.  
 💻 Practicing **Data Structures & Algorithms in C++** to write clean, efficient code.  
 🚀 Aspiring **AI/ML Engineer** | Open to internships & collaborative projects.
