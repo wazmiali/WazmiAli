@@ -9,7 +9,6 @@
 💻 Strong interest in **Data Structures & Algorithms using C++**, problem-solving, and efficient coding.
 
  <p style="font-size:12px;">🚀 Aspiring AI/ML Engineer | Building Projects & Practical AI Solutions.</p>
----
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wazmiali)         [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://wazmiali.vercel.app/)        [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Wazmi/) 
 ---
